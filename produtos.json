@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "categoria_nome": "Quadros",
+    "subcategoria_nome": "Águia",
+    "nome": "Aguia",
+    "preco_loja": 56.5625,
+    "largura": 60.0,
+    "altura": 60.0,
+    "material": "Madeira Maciça",
+    "observacao": "Peça autoral KA-MÃO desenvolvida com acabamento artesanal.",
+    "imagem": "Img/Aguia/aguia.jpg"
+  },
+  {
+    "id": 2,
+    "categoria_nome": "Quadros",
+    "subcategoria_nome": "Tigre",
+    "nome": "Tigree",
+    "preco_loja": 55.0,
+    "largura": 60.0,
+    "altura": 40.0,
+    "material": "Madeira Maciça",
+    "observacao": "Peça autoral KA-MÃO desenvolvida com acabamento artesanal.",
+    "imagem": "Img/Tigres/tigree.jpg"
+  },
+  {
+    "id": 3,
+    "categoria_nome": "Quadros",
+    "subcategoria_nome": "Tigre",
+    "nome": "Trigre2",
+    "preco_loja": 104.5625,
+    "largura": 100.0,
+    "altura": 100.0,
+    "material": "Madeira Maciça",
+    "observacao": "Peça autoral KA-MÃO desenvolvida com acabamento artesanal.",
+    "imagem": "Img/Tigres/trigre2.jpg"
+  },
+  {
+    "id": 4,
+    "categoria_nome": "Quadros",
+    "subcategoria_nome": "Taco",
+    "nome": "Taco1",
+    "preco_loja": 56.5625,
+    "largura": 50.0,
+    "altura": 50.0,
+    "material": "Madeira Maciça",
+    "observacao": "Peça autoral KA-MÃO desenvolvida com acabamento artesanal.",
+    "imagem": ""
+  },
+  {
+    "id": 5,
+    "categoria_nome": "Quadros",
+    "subcategoria_nome": "Taco",
+    "nome": "Taco1",
+    "preco_loja": 56.5625,
+    "largura": 50.0,
+    "altura": 50.0,
+    "material": "Madeira Maciça",
+    "observacao": "Peça autoral KA-MÃO desenvolvida com acabamento artesanal.",
+    "imagem": ""
+  },
+  {
+    "id": 6,
+    "categoria_nome": "Quadros",
+    "subcategoria_nome": "Taco",
+    "nome": "Taco1",
+    "preco_loja": 56.5625,
+    "largura": 50.0,
+    "altura": 50.0,
+    "material": "Madeira Maciça",
+    "observacao": "Peça autoral KA-MÃO desenvolvida com acabamento artesanal.",
+    "imagem": ""
+  }
+]

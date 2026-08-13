@@ -1,0 +1,147 @@
+
+
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>KA-MÃO | Design & Arte Sustentável</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- TOPO FIXO E INFORMATIVO -->
+    <header class="topo-fixo">
+        <div class="topo-container">
+            <div class="logo">
+                <h1>KA-MÃO</h1>
+                <span>ARQUITETURA & DESIGN</span>
+            </div>
+
+            <!-- Resumo Informativo do Carrinho -->
+            <div class="carrinho-resumo" id="carrinho-resumo">
+                <div class="resumo-item">
+                    <span class="label">PRODUTO</span>
+                    <span class="valor" id="resumo-produtos-qtd">0 itens</span>
+                </div>
+                <div class="resumo-separador"></div>
+                <div class="resumo-item">
+                    <span class="label">QUANTIDADE</span>
+                    <span class="valor" id="resumo-qtd-total">0</span>
+                </div>
+                <div class="resumo-separador"></div>
+                <div class="resumo-item">
+                    <span class="label">TOTAL</span>
+                    <span class="valor destaque" id="resumo-valor-total">R$ 0,00</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- MENU QUADROS DECORATIVOS -->
+    <nav class="menu-quadros">
+        <div class="menu-container">
+            <button class="btn-quadro active" data-categoria="quadros">
+                <span class="quadro-titulo">QUADROS</span>
+                <span class="quadro-sub">Mosaicos & Arte</span>
+            </button>
+            <button class="btn-quadro" data-categoria="banquetas">
+                <span class="quadro-titulo">BANQUETAS</span>
+                <span class="quadro-sub">Compensado Preto</span>
+            </button>
+            <button class="btn-quadro" data-categoria="quem-somos">
+                <span class="quadro-titulo">QUEM SOMOS</span>
+                <span class="quadro-sub">Nossa Filosofia</span>
+            </button>
+            <button class="btn-quadro" data-categoria="outros">
+                <span class="quadro-titulo">OUTROS</span>
+                <span class="quadro-sub">Peças Exclusivas</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="conteudo-principal">
+        <div class="container-vitrine">
+
+            <!-- SUBFILTROS (preenchido dinamicamente pelo JS) -->
+            <div class="subfiltros-bar" id="subfiltros-bar"></div>
+
+            <!-- GRID DE PRODUTOS / SEÇÃO QUEM SOMOS -->
+            <div class="produtos-grid" id="produtos-grid"></div>
+
+        </div>
+    </main>
+
+    <!-- MODAL DE PRODUTO -->
+    <div class="modal-overlay" id="modal-produto">
+        <div class="modal-container">
+            <button class="modal-fechar" id="modal-fechar">&times;</button>
+            <div class="modal-corpo">
+                <div class="modal-galeria">
+                    <div class="imagem-principal-wrapper">
+                        <img id="modal-img-principal" src="" alt="Produto KA-MÃO">
+                    </div>
+                    <div class="miniaturas-list" id="modal-miniaturas"></div>
+                </div>
+
+                <div class="modal-detalhes">
+                    <h2 id="modal-nome">--</h2>
+                    <p class="modal-material" id="modal-material">--</p>
+                    <p class="modal-medidas" id="modal-medidas">--</p>
+                    <p class="modal-descricao" id="modal-descricao">--</p>
+
+                    <div class="modal-preco-box">
+                        <span class="preco-label">VALOR</span>
+                        <span class="preco-valor" id="modal-preco">R$ 0,00</span>
+                    </div>
+
+                    <div class="modal-acoes">
+                        <div class="controle-quantidade">
+                            <button type="button" class="btn-qtd" id="btn-qtd-menos">-</button>
+                            <input type="number" id="input-qtd" value="1" min="1" readonly>
+                            <button type="button" class="btn-qtd" id="btn-qtd-mais">+</button>
+                        </div>
+                        <button type="button" class="btn-adicionar" id="btn-adicionar-carrinho">
+                            ADICIONAR AO CARRINHO
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL DE FINALIZAR PEDIDO -->
+    <div class="modal-overlay" id="modal-checkout">
+        <div class="modal-container" style="max-width: 480px;">
+            <button class="modal-fechar" id="checkout-fechar">&times;</button>
+            <div class="modal-detalhes" style="padding: 28px;">
+                <h2>Finalizar Pedido</h2>
+
+                <div id="checkout-resumo-itens" style="margin: 16px 0; font-size: 0.85rem; color: var(--texto-suave);"></div>
+
+                <p class="modal-material" style="margin-top: 12px;">NOME</p>
+                <input type="text" id="checkout-nome" placeholder="Digite seu nome"
+                    style="width:100%; padding:10px; margin-top:6px; border-radius:6px; border:1.5px solid var(--pinus-borda-escura);">
+
+                <p class="modal-material" style="margin-top: 14px;">ENDEREÇO DE ENTREGA</p>
+                <input type="text" id="checkout-endereco" placeholder="Rua, número, bairro"
+                    style="width:100%; padding:10px; margin-top:6px; border-radius:6px; border:1.5px solid var(--pinus-borda-escura);">
+
+                <button type="button" class="btn-adicionar" id="checkout-enviar" style="width:100%; margin-top:22px; padding:14px;">
+                    ENVIAR PEDIDO NO WHATSAPP
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- BARRA FIXA "FINALIZAR PEDIDO" -->
+    <div id="barra-finalizar" style="display:none; position:fixed; bottom:0; left:0; width:100%; background:var(--madeira-escura-base); padding:14px 20px; justify-content:space-between; align-items:center; z-index:1500; box-shadow:0 -6px 16px rgba(0,0,0,0.3);">
+        <span id="barra-total" style="color:#fff; font-weight:900; font-size:1rem;">R$ 0,00</span>
+        <button type="button" id="btn-finalizar-pedido" class="btn-adicionar" style="padding:12px 24px;">FINALIZAR PEDIDO</button>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
